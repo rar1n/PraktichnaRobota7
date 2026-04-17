@@ -1,0 +1,3 @@
+H:\Лабораторні\praktichnarobota7(2)\praktichnarobota7(2)\x64\Debug\praktichnarobota7(2).vcxproj.AssemblyReference.cache
+H:\Лабораторні\praktichnarobota7(2)\praktichnarobota7(2)\x64\Debug\praktichnarobota72.MyForm.resources
+H:\Лабораторні\praktichnarobota7(2)\praktichnarobota7(2)\x64\Debug\praktichnarobota7(2).vcxproj.GenerateResource.cache
